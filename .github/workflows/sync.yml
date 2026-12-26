@@ -1,6 +1,9 @@
 name: Sync and Deploy Assets
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
     inputs:
       service:
@@ -34,7 +37,7 @@ jobs:
       - id: set-matrix
         name: Generate Matrix Configuration
         run: |
-          CHOICE="${{ github.event.inputs.service }}"
+          CHOICE="${{ github.event.inputs.service || 'all' }}"
           if [ "$CHOICE" = "all" ]; then
             SERVICES_JSON=$(find . -maxdepth 1 -type d ! -name ".*" ! -name "." ! -name "connect" | sed 's|^\./||' | jq -R . | jq -s -c .)
             echo "matrix=$SERVICES_JSON" >> $GITHUB_OUTPUT
