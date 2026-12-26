@@ -97,3 +97,5 @@ SpikeBossUlti,Attack,true,true,,250,150,,23,,,,400,100,0,,1,,true,,,,1,5,,,,Cact
 SpikeBossUlti2,Attack,true,true,,230,150,,30,,,,700,100,0,,1,,true,,,,1,6,,,,CactusBossNovaProjectile,CactusMini2,,,,,skillicon_bigger_granade,,,sc/ui.sc,plasma_bomb_button,cactus_boss_attack_ulti,,,,,,,true
 SpikeBossUlti3,Attack,true,true,,190,150,,35,,,,1000,100,70,,1,,true,,,,2,8,,,,CactusBossThornProjectile3,CactusMini2,,,,,skillicon_bigger_granade,,,sc/ui.sc,plasma_bomb_button,cactus_boss_attack_ulti,,,,,,,true
 SpikeBossUlti4,Attack,true,true,,150,150,,40,,,,1300,120,100,,1,,true,,,,2,8,,,,CactusBossThornProjectile4,CactusMini3,,,,,skillicon_bigger_granade,,,sc/ui.sc,plasma_bomb_button,cactus_boss_attack_ulti,,,,,,,true
+SpawnerDudeUlti,Attack,true,true,true,50,250,,15,,,,,,200,,,1,,true,,,,1,1,,,,SpawnerDudeUltiProjectile,SpawnerDudeTurret,,,,,skillicon_build_bigger_turret,,,sc/ui.sc,turret_button,,,,,,,,
+SpawnerDudeWeapon,Attack,true,true,true,250,150,,21,,,1600,3,700,100,,,1,,true,,,,,,,,,SpawnerDudeProjectile,,,,,,,,,sc/ui.sc,rapid_fire_button,colt_def_atk,,,,,,,
